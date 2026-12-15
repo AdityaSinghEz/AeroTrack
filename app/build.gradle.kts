@@ -1,4 +1,3 @@
-import java.util.Properties
 
 plugins {
     alias(libs.plugins.android.application)
@@ -21,9 +20,6 @@ android {
             useSupportLibrary = true
         }
 
-        val keystoreFile = project.rootProject.file("secret.properties")
-        val properties = Properties()
-        properties.load(keystoreFile.inputStream())
     }
 
     buildTypes {

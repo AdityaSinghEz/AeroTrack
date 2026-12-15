@@ -100,15 +100,7 @@ app/src/main/java/com/aerotrack/app/
 
 2. Open in Android Studio.
 
-3. Create `secret.properties` in the project root (required by `build.gradle.kts` at build time):
-   ```
-   # Copy from secret.properties.example
-   FLIGHTRADAR24_API_KEY=placeholder
-   FLIGHTAWARE_API_KEY=placeholder
-   ```
-   These keys are not used by any active code path. The live data source (airplanes.live) requires no key.
-
-4. Build and run on a physical Android device.
+3. Build and run on a physical Android device.
 
 ---
 
