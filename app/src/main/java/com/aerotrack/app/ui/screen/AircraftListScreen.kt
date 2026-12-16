@@ -138,6 +138,16 @@ private fun AircraftList(
     aircraftList: List<Aircraft>,
     userLocation: Location?
 ) {
+    val sortedAircraft = remember(aircraftList, userLocation) {
+        if (userLocation == null) aircraftList
+        else aircraftList.sortedBy { plane ->
+            val lat = plane.latitude
+            val lon = plane.longitude
+            if (lat == null || lon == null) Double.MAX_VALUE
+            else GeoUtils.distance(userLocation.lat, userLocation.lon, lat, lon)
+        }
+    }
+
     LazyColumn(
         contentPadding = PaddingValues(8.dp)
     ) {
@@ -147,7 +157,7 @@ private fun AircraftList(
                 aircraftCount = aircraftList.size
             )
         }
-        items(items = aircraftList, key = { it.id }) { plane ->
+        items(items = sortedAircraft, key = { it.id }) { plane ->
             val distanceKm = userLocation?.let { loc ->
                 GeoUtils.distance(
                     loc.lat, loc.lon,
