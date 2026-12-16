@@ -64,7 +64,8 @@ object GeoUtils {
             "N","NE","E","SE","S","SW","W","NW"
         )
 
-        val index = ((heading + 22.5) / 45).toInt() % 8
+        val normalized = ((heading % 360) + 360) % 360
+        val index = ((normalized + 22.5) / 45).toInt() % 8
 
         return dirs[index]
     }
