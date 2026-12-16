@@ -1,8 +1,24 @@
+<div align="center">
+
 # AeroTrack ✈️
 
-An Android app that uses **augmented reality** to identify aircraft visible through your camera and overlay their live flight data in real time.
+**Point your phone at the sky and see which planes are up there.**
 
-Point your phone at the sky — AeroTrack projects flight information directly onto the aircraft you see, with no map required.
+An Android AR flight tracker with a custom 3D projection engine. No ARCore, no Maps SDK.
+
+[![Android CI](https://github.com/AdityaSinghEz/AeroTrack/actions/workflows/android.yml/badge.svg)](https://github.com/AdityaSinghEz/AeroTrack/actions/workflows/android.yml)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![Min SDK](https://img.shields.io/badge/minSdk-26-3DDC84?logo=android&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+<img src="docs/screenshots/radar.png" width="260" alt="Radar view of nearby aircraft">
+<img src="docs/screenshots/aircraft-list.png" width="260" alt="Aircraft list with flight details">
+<img src="docs/screenshots/developer-console.png" width="260" alt="Developer console with mock controls">
+
+<sub>Radar · Live flight details · Developer console (screens shown in mock mode)</sub>
+
+</div>
 
 ---
 
@@ -32,9 +48,9 @@ AeroTrack uses a fully custom AR projection pipeline — no Google Maps SDK, no 
 - **Off-screen directional indicators** — arrows showing where aircraft are when outside the camera's field of view
 - **Aircraft detail view** — callsign, altitude, speed, heading, and distance
 - **Radar screen** — 2D top-down radar showing nearby aircraft relative to your position
-- **Aircraft list screen** — full list of all aircraft in range with sorting
+- **Aircraft list screen** — all aircraft in range, sorted nearest first
 - **Mock / offline mode** — built-in mock data source, no network needed
-- **Developer settings** — toggle mock mode, sensor mode (real/mock/hybrid), and AR debug overlay
+- **Developer settings** — mock mode, simulated location and heading, and AR debug tools
 
 ---
 
