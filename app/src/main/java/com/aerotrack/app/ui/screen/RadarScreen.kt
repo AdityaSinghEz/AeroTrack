@@ -567,7 +567,7 @@ private fun DrawScope.drawAircraft(
 
             // Altitude
             val altText = if (plane.altitude == 0) "GND"
-            else "${plane.altitude / 100}FL"   // e.g. 35000 → FL350 displayed as 350
+            else "FL%03d".format(plane.altitude / 100)   // e.g. 35000 -> FL350
             val altMeasured = textMeasurer.measure(
                 text  = altText,
                 style = TextStyle(

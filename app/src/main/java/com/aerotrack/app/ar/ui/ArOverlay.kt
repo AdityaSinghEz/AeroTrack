@@ -96,7 +96,7 @@ private fun DrawScope.drawAircraftMarker(
     // Labels
     val callsign = aircraft.aircraft.callsign
     val altText = if (aircraft.aircraft.altitude == 0) "GND"
-    else "${aircraft.aircraft.altitude / 100}FL"
+    else "FL%03d".format(aircraft.aircraft.altitude / 100)
     val distText = "${"%.1f".format(aircraft.distanceKm)}km"
 
     val labelText = "$callsign · $altText"
