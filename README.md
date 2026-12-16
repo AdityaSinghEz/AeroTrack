@@ -16,6 +16,8 @@ An Android AR flight tracker with a custom 3D projection engine. No ARCore, no M
 <img src="docs/screenshots/aircraft-list.png" width="260" alt="Aircraft list with flight details">
 <img src="docs/screenshots/developer-console.png" width="260" alt="Developer console with mock controls">
 
+**[Download the APK](https://github.com/AdityaSinghEz/AeroTrack/releases/latest)**
+
 <sub>Radar · Live flight details · Developer console (screens shown in mock mode)</sub>
 
 </div>
