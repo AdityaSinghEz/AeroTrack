@@ -411,7 +411,7 @@ private fun AppInfoContent(
     HorizontalDivider()
 
     DevLabel("Developer")
-    DevDataRow(label = "Name", value = "Dhruv Anand")
-    DevDataRow(label = "Email", value = "ananddhruv29@gmail.com")
-    DevDataRow(label = "GitHub", value = "github.com/dhruvnnd")
+    DevDataRow(label = "Name", value = "Aditya Singh")
+    DevDataRow(label = "Email", value = "singhaditya4work@gmail.com")
+    DevDataRow(label = "GitHub", value = "github.com/AdityaSinghEz")
 }

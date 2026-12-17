@@ -10,7 +10,7 @@ data class Aircraft(
     val groundSpeed: Double,
     val verticalRate: Int,
 
-    val registration: String?,          // was only available in FR24 summary endpoint
+    val registration: String?,          
     val typeCode: String?,              // e.g. "B738"
     val description: String?,           // e.g. "BOEING 737-800"
     val dataSourceType: DataSourceType, // data quality indicator
